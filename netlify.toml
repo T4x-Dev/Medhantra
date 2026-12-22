@@ -1,0 +1,9 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  publish = "Med01"
+
+[[redirects]]
+  from = "/Med01/Medhantra%20Academy.html"
+  to = "/"
+  status = 301
